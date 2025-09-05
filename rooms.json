@@ -1,0 +1,74 @@
+[
+    {
+        "name": "Deluxe Room",
+        "image": "image/deluxe.jpeg",
+        "features": ["King Bed", "Free WiFi", "City View", "Breakfast Included"],
+        "price": "$120/night"
+    },
+    {
+        "name": "Executive Suite",
+        "image": "image/Executive Suite.jpeg",
+        "features": ["King Bed", "Sea View", "Mini Bar", "Private Balcony"],
+        "price": "$200/night"
+    },
+    {
+        "name": "Presidential Suite",
+        "image": "image/presidential.jpeg",
+        "features": ["King Bed", "Ocean View", "Private Pool", "Luxury Bathroom"],
+        "price": "$500/night"
+    },
+    {
+        "name": "Standard Room",
+        "image": "image/standard.jpeg",
+        "features": ["Queen Bed", "City View", "Free WiFi", "Air Conditioning"],
+        "price": "$80/night"
+    },
+    {
+        "name": "Deluxe Room",
+        "image": "image/deluxe.jpeg",
+        "features": ["King Bed", "Free WiFi", "City View", "Breakfast Included"],
+        "price": "$110/night"
+    },
+    {
+        "name": "Executive Suite",
+        "image": "image/Executive Suite.jpeg",
+        "features": ["King Bed", "Sea View", "Mini Bar", "Private Balcony"],
+        "price": "$1200/night"
+    },
+    {
+        "name": "Presidential Suite",
+        "image": "image/presidential.jpeg",
+        "features": ["King Bed", "Ocean View", "Private Pool", "Luxury Bathroom"],
+        "price": "$600/night"
+    },
+    {
+        "name": "Standard Room",
+        "image": "image/standard.jpeg",
+        "features": ["Queen Bed", "City View", "Free WiFi", "Air Conditioning"],
+        "price": "$90/night"
+    },
+    {
+        "name": "Deluxe Room",
+        "image": "image/deluxe.jpeg",
+        "features": ["King Bed", "Free WiFi", "City View", "Breakfast Included"],
+        "price": "$110/night"
+    },
+    {
+        "name": "Executive Suite",
+        "image": "image/Executive Suite.jpeg",
+        "features": ["King Bed", "Sea View", "Mini Bar", "Private Balcony"],
+        "price": "$1200/night"
+    },
+    {
+        "name": "Presidential Suite",
+        "image": "image/presidential.jpeg",
+        "features": ["King Bed", "Ocean View", "Private Pool", "Luxury Bathroom"],
+        "price": "$600/night"
+    },
+    {
+        "name": "Standard Room",
+        "image": "image/standard.jpeg",
+        "features": ["Queen Bed", "City View", "Free WiFi", "Air Conditioning"],
+        "price": "$90/night"
+    }
+]
